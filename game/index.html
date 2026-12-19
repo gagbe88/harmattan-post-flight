@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HARMATTAN POST: 12 sorties, 4 aircraft, 6 lagoon airfields, 18 hangar refits, 3 weather fronts, 6 part damage, lit cockpit, ring runs, medevac, airdrops, water scoop fire drops, fuel planner with divert calls, graded PAPI landings, flight recorder</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%230f9f9a%27/%3E%3Cpath d=%27M12 40 L32 14 L52 40 L32 34 Z%27 fill=%27%23fff6e2%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Harmattan Post, a bright lagoon flight game. Fly the mail, the rings and the graded landings over a turquoise lagoon and mangrove delta."></canvas>
+<div id="ui">
+  <section id="screen-campaign" class="screen hidden" aria-label="Campaign logbook, hangar and refit workshop"></section>
+  <section id="screen-debrief" class="screen hidden" aria-label="Sortie debrief and flight recorder"></section>
+  <div id="overlay-briefing" class="modal hidden" aria-label="Sortie briefing and fuel planner"></div>
+  <div id="overlay-help" class="modal hidden" aria-label="Controls and help"></div>
+  <div id="overlay-pause" class="modal hidden" aria-label="Paused"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
